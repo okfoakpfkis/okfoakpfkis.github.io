@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://pshlpligpaeqnfgxwlit.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Słowolot — Twoja ekipa</title><link rel="stylesheet" href="training.css"><meta name="theme-color" content="#f8f8f0"><link rel="apple-touch-icon" href="../icon.png"><link rel="manifest" href="../app.webmanifest"><link rel="stylesheet" href="../web.css"><script defer src="../web.js"></script></head><body><nav class="web-menu" aria-label="Menu gry"><a href="../" data-web-menu="online"><span aria-hidden="true">‹</span> Wybór trybu</a></nav><main id="app"></main><footer class="support-links"><button type="button" id="support-open">Pomoc i zgłoszenia</button><a href="privacy.html">Polityka prywatności</a></footer>
+<dialog id="support-dialog" aria-labelledby="support-title">
+ <form id="support-form">
+  <h2 id="support-title">Pomoc i zgłoszenia</h2>
+  <label>Temat<select name="kind" id="support-kind"><option value="help">Pomoc z grą</option><option value="content">Zgłoś treść</option><option value="player">Zgłoś gracza</option><option value="privacy">Moje dane</option></select></label>
+  <label hidden>Gracz<select id="support-player"></select></label>
+  <label>Co się stało?<textarea name="message" minlength="5" maxlength="700" required rows="3" placeholder="Opisz sprawę lub wskaż odpowiedź do sprawdzenia."></textarea></label>
+  <p class="note">Odbiorca: fuzje.kacpra@wp.pl. Sprawdzisz treść i wyślesz ją w swojej poczcie.</p>
+  <p role="status" id="support-status"></p>
+  <button class="btn primary" id="support-send" type="submit">Otwórz pocztę</button>
+  <button class="btn secondary" id="support-copy" type="button">Kopiuj treść i adres</button>
+  <button class="btn text" id="support-close" type="button">Zamknij</button>
+ </form>
+</dialog>
+<div id="message" role="alert"></div><script src="engine.js"></script><script src="catalog.js"></script><script src="flight.js"></script><script src="match-break.js"></script><script src="review-ui.js"></script><script src="network.js"></script><script src="support.js"></script><script src="duel-search.js"></script><script src="online.js"></script></body></html>

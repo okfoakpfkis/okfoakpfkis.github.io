@@ -1,0 +1,11 @@
+{
+  "name": "Słowolot – Państwa, miasta",
+  "short_name": "Słowolot",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f8f0",
+  "theme_color": "#f8f8f0",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
